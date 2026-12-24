@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title>程式架構圖</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#74655f"/></marker></defs>
+<rect width="1600" height="640" fill="#fff"/>
+<text x="30" y="50" font-size="28" fill="#4a3f3a" font-weight="700">湯湯水水設計工作所｜程式架構圖</text>
+<text x="30" y="80" font-size="16" fill="#74655f">使用 Astro。新增作品只要加一個資料檔和圖片，列表、內頁與連結會自動產生。</text>
+<rect x="30" y="120" width="340" height="400" rx="8" fill="#fff" stroke="#a2938b" stroke-width="1.5"/>
+<path d="M30 184V128a8 8 0 0 1 8-8H362a8 8 0 0 1 8 8V184z" fill="#fff4e8" stroke="#a2938b" stroke-width="1.5"/>
+<text x="50" y="150" font-size="20" fill="#4a3f3a" font-weight="700">1　內容</text>
+<text x="50" y="173" font-size="14" fill="#4a3f3a">平常只需要改這裡</text>
+<text x="50" y="220" font-size="16" fill="#4a3f3a" font-weight="700">src/content/works/</text>
+<text x="50" y="243" font-size="15" fill="#74655f">每件作品一個 .md 檔</text>
+<text x="50" y="280" font-size="16" fill="#4a3f3a" font-weight="700">src/assets/works/</text>
+<text x="50" y="303" font-size="15" fill="#74655f">作品原圖</text>
+<text x="50" y="340" font-size="16" fill="#4a3f3a" font-weight="700">src/data/site.json</text>
+<text x="50" y="363" font-size="15" fill="#74655f">聯絡方式、社群、版權</text>
+<text x="50" y="400" font-size="16" fill="#4a3f3a" font-weight="700">src/data/experience.json</text>
+<text x="50" y="423" font-size="15" fill="#74655f">經歷年表</text>
+<text x="50" y="460" font-size="16" fill="#4a3f3a" font-weight="700">src/data/clients.json</text>
+<text x="50" y="483" font-size="15" fill="#74655f">客戶名稱與 Logo</text>
+<path d="M370 320H427" fill="none" stroke="#74655f" stroke-width="2" marker-end="url(#a)"/>
+<rect x="430" y="120" width="340" height="400" rx="8" fill="#fff" stroke="#a2938b" stroke-width="1.5"/>
+<path d="M430 184V128a8 8 0 0 1 8-8H762a8 8 0 0 1 8 8V184z" fill="#d5bfbb" stroke="#a2938b" stroke-width="1.5"/>
+<text x="450" y="150" font-size="20" fill="#4a3f3a" font-weight="700">2　版型</text>
+<text x="450" y="173" font-size="14" fill="#4a3f3a">全站共用，只寫一次</text>
+<text x="450" y="220" font-size="16" fill="#4a3f3a" font-weight="700">layouts/Base</text>
+<text x="450" y="243" font-size="15" fill="#74655f">選單、頁尾、分享資訊</text>
+<text x="450" y="280" font-size="16" fill="#4a3f3a" font-weight="700">components/WorkCard</text>
+<text x="450" y="303" font-size="15" fill="#74655f">作品卡片</text>
+<text x="450" y="340" font-size="16" fill="#4a3f3a" font-weight="700">components/TagFilter</text>
+<text x="450" y="363" font-size="15" fill="#74655f">標籤篩選</text>
+<text x="450" y="400" font-size="16" fill="#4a3f3a" font-weight="700">components/Contact</text>
+<text x="450" y="423" font-size="15" fill="#74655f">聯絡區</text>
+<text x="450" y="460" font-size="16" fill="#4a3f3a" font-weight="700">styles/tokens.css</text>
+<text x="450" y="483" font-size="15" fill="#74655f">顏色、字級、間距</text>
+<path d="M770 320H827" fill="none" stroke="#74655f" stroke-width="2" marker-end="url(#a)"/>
+<rect x="830" y="120" width="340" height="400" rx="8" fill="#fff" stroke="#a2938b" stroke-width="1.5"/>
+<path d="M830 184V128a8 8 0 0 1 8-8H1162a8 8 0 0 1 8 8V184z" fill="#d5bfbb" stroke="#a2938b" stroke-width="1.5"/>
+<text x="850" y="150" font-size="20" fill="#4a3f3a" font-weight="700">3　頁面</text>
+<text x="850" y="173" font-size="14" fill="#4a3f3a">決定要產生哪些網頁</text>
+<text x="850" y="220" font-size="16" fill="#4a3f3a" font-weight="700">pages/index</text>
+<text x="850" y="243" font-size="15" fill="#74655f">首頁</text>
+<text x="850" y="280" font-size="16" fill="#4a3f3a" font-weight="700">pages/works/index</text>
+<text x="850" y="303" font-size="15" fill="#74655f">作品列表</text>
+<text x="850" y="340" font-size="16" fill="#4a3f3a" font-weight="700">pages/works/[slug]</text>
+<text x="850" y="363" font-size="15" fill="#74655f">每件作品自動產生一頁</text>
+<text x="850" y="400" font-size="16" fill="#4a3f3a" font-weight="700">pages/about</text>
+<text x="850" y="423" font-size="15" fill="#74655f">關於</text>
+<path d="M1170 320H1227" fill="none" stroke="#74655f" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1230" y="120" width="340" height="400" rx="8" fill="#fff" stroke="#a2938b" stroke-width="1.5"/>
+<path d="M1230 184V128a8 8 0 0 1 8-8H1562a8 8 0 0 1 8 8V184z" fill="#d5bfbb" stroke="#a2938b" stroke-width="1.5"/>
+<text x="1250" y="150" font-size="20" fill="#4a3f3a" font-weight="700">4　輸出</text>
+<text x="1250" y="173" font-size="14" fill="#4a3f3a">純靜態網頁</text>
+<text x="1250" y="220" font-size="16" fill="#4a3f3a" font-weight="700">HTML／CSS／少量 JS</text>
+<text x="1250" y="243" font-size="15" fill="#74655f">不再使用 jQuery</text>
+<text x="1250" y="280" font-size="16" fill="#4a3f3a" font-weight="700">壓縮後的圖片</text>
+<text x="1250" y="303" font-size="15" fill="#74655f">WebP、多尺寸、延遲載入</text>
+<text x="1250" y="340" font-size="16" fill="#4a3f3a" font-weight="700">靜態空間</text>
+<text x="1250" y="363" font-size="15" fill="#74655f">例如 GitHub Pages</text>
+<text x="30" y="575" font-size="20" fill="#4a3f3a" font-weight="700">一件作品的資料欄位</text>
+<text x="30" y="608" font-size="16" fill="#4a3f3a">標題、年份、客戶、標籤、負責項目、合作者、封面圖、作品圖、設計說明、製作細節（選填）、是否放首頁精選</text>
+</svg>

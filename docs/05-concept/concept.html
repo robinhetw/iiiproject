@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>概念視覺圖</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#d6c1b6;--ink:#2e2420;--drop:#73c8e3;--paper:#fbf3e4;--red:#c8261f;--deep:#123039;--serif:"Noto Serif TC",serif;--pad:72px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:400 16px/1.8 "Noto Sans TC",sans-serif}h2,h3,p,ul,dl,dd{margin:0;padding:0}h2,h3{font-family:var(--serif);font-weight:900}img{display:block}
+.f{position:relative;overflow:hidden}.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:500;font-size:15px;padding:9px 24px;border-radius:99px;white-space:nowrap}
+/* 倒影 */
+#say{background:var(--rose);height:830px}.shore{position:absolute;inset:0 0 auto;height:420px;display:flex;align-items:flex-end;padding:0 var(--pad) 22px}
+.line{font:900 148px/1.17 var(--serif);letter-spacing:-.01em;white-space:nowrap}.water{position:absolute;inset:408px 0 0;background:linear-gradient(#a5deef,var(--drop) 55%,#56b3d0)}
+.water .edge{position:absolute;left:0;top:-16px;width:100%;height:34px}.refl{position:absolute;left:0;right:0;top:0;height:392px;overflow:hidden;filter:url(#rip);-webkit-mask:linear-gradient(#000 45%,#0008 96%);mask:linear-gradient(#000 45%,#0008 96%)}
+.refl .line{position:absolute;left:var(--pad);bottom:auto;top:4px;transform:scaleY(-1);color:transparent;-webkit-background-clip:text;background-clip:text;background-repeat:no-repeat;background-image:url(../../images/projects/index_projects/index_800_525_1.jpg),url(../../images/projects/goldenhorse54/invationcard4.jpg),url(../../images/projects/index_projects/index_800_525_8.jpg),url(../../images/projects/index_projects/index_800_525_9.jpg);background-size:30% 100%,46% 150%,50% 160%,34% 100%;background-position:0 0,38% 60%,72% 45%,100% 0;background-position:0 0,340px 60%,560px 40%,100% 0;background-size:300px 100%,480px 170%,420px 190%,40% 100%}
+.rings{position:absolute;right:16%;top:120px;width:420px}.say-t{position:absolute;right:var(--pad);bottom:44px;color:var(--ink);text-align:right;font-size:17px}
+/* 湯碗＋作品 */
+.shop{background:#fff;height:900px;display:grid;grid-template-columns:42% 1fr}.left{position:relative;background:var(--rose);overflow:hidden}.left h2{position:absolute;left:var(--pad);top:44px;font-size:68px;line-height:1.2;z-index:3}.left .tip{position:absolute;left:var(--pad);top:132px;z-index:3}
+.pot{position:absolute;left:-60px;top:252px;width:600px;height:600px;border-radius:50%;background:#fffaf3;padding:19px;box-shadow:0 30px 60px -30px #2e242080}.broth{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 34% 28%,#d9ae63,#b98a3a 62%,#9b7029)}
+.broth.film{background:radial-gradient(circle at 34% 28%,#7d2340,#5a1026 60%,#430a1b)}.broth>b{position:absolute;border-radius:47% 53% 55% 45%/52% 45% 55% 48%;color:#fff;display:grid;place-content:center;text-align:center;font:900 38px/1.15 var(--serif);box-shadow:0 12px 22px -8px #0008}.broth small{display:block;font:500 14px/1.6 "Noto Sans TC"}.broth .ghost{position:absolute;inset:0;display:grid;place-items:center;color:#fff;opacity:.17;font:900 210px/1 var(--serif);white-space:nowrap}
+.steam{position:absolute;left:60px;top:150px;width:420px;height:420px;z-index:2;pointer-events:none}.allb{position:absolute;left:calc(var(--pad) + 250px);top:128px;z-index:3;border:2px solid var(--ink);border-radius:99px;padding:3px 18px;font-weight:500;font-size:15px}.allb.on{background:var(--ink);color:#fff}
+.right{position:relative;overflow:hidden}.track{position:absolute;left:64px;right:var(--pad);display:flex;flex-direction:column;gap:120px}.wk.l{width:88%}.wk.s{width:56%;align-self:flex-end}.wk img{width:100%;aspect-ratio:3/2;object-fit:cover}.wk .r{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px}.wk h3{font-size:28px;line-height:1.4}.wk.s h3{font-size:23px}.wk p{font-size:14px}
+/* 熟客 */
+.guests{background:#fff;padding:130px var(--pad);display:grid;grid-template-columns:auto 1fr;gap:8vw;align-items:center}.guests h2{writing-mode:vertical-rl;font-size:clamp(56px,9vw,140px);line-height:1.05}.guests ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:56px 28px;place-items:center}.guests img{max-width:100%;max-height:64px}
+.foot{background:var(--ink);color:#fff;display:flex;justify-content:space-between;gap:20px;padding:26px var(--pad);font-size:14px}
+/* 整頁長圖：只留一份湯碗區，作品全部展開 */
+.flow #f3b,.flow #f3c,.flow #steps{display:none}.flow #f3a{height:auto}.flow #f3a .left{min-height:900px}.flow #f3a .right{padding:56px var(--pad) 110px 64px}.flow #f3a .track{position:static}
+/* 掌廚 */
+#chef{background:var(--drop);display:grid;grid-template-columns:1fr 1fr;height:900px}#chef>img{width:100%;height:900px;object-fit:cover}#chef>div{padding:60px var(--pad) 0 80px}#chef h2{font-size:78px;line-height:1.2}#chef blockquote{margin:22px 0 34px;font:900 31px/1.55 var(--serif)}#chef blockquote small{display:block;font:400 14px/2 "Noto Sans TC"}#chef dt{font:900 24px/1.5 var(--serif);border-top:2px solid;padding-top:12px}#chef dd{padding:2px 0 18px}
+/* 見底 */
+#end{background:var(--ink);height:940px}.big{position:absolute;left:50%;top:50%;width:860px;height:860px;transform:translate(-50%,-50%);border-radius:50%;background:#fffaf3;box-shadow:0 0 0 1px #fff3,0 40px 90px #000a}.big:before{content:"";position:absolute;inset:24px;border-radius:50%;background:radial-gradient(circle at 50% 42%,#fffdf8 38%,#efe4d3 72%,#d9c8b0)}.big svg{position:absolute;inset:24px;width:calc(100% - 48px);height:calc(100% - 48px)}
+.big .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:40px}.big h2{font-size:104px;line-height:1.2}.big dl{display:grid;grid-template-columns:auto auto;gap:4px 20px;text-align:left;margin:22px 0 26px}.big dt{color:#8a6a52}.big .btn{font-size:18px;padding:13px 36px;background:var(--red)}
+#steps{background:var(--ink);color:#fff;height:440px;display:grid;grid-template-columns:repeat(3,1fr);place-items:center;text-align:center;padding:30px 120px}.sb{position:relative;width:280px;height:280px;border-radius:50%;background:#fffaf3;display:grid;place-items:center;color:var(--ink);font:900 34px/1 var(--serif);margin:0 auto 16px}.sb i{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9ae63,#b98a3a 62%,#9b7029)}.sb span{position:relative}
+@media(max-width:767px){:root{--pad:22px}
+#say{height:520px}.shore{height:262px;padding-bottom:20px}.line{font-size:47px}.water{inset:252px 0 0}.refl{height:150px}.refl .line{background-size:110px 100%,170px 170%,150px 190%,38% 100%;background-position:0 0,100px 60%,190px 40%,100% 0}.rings{width:220px;right:4%;top:70px}.say-t{font-size:15px;bottom:26px}
+.shop{height:auto;display:block}.left{height:560px}.left h2{font-size:46px;top:28px}.left .tip{top:88px}.allb{left:auto;right:22px;top:86px}.pot{width:392px;height:392px;left:22px;top:140px;padding:12px}.broth>b{zoom:.66}.broth .ghost{font-size:130px}.steam{left:60px;top:80px;width:300px;height:300px}.right{padding:56px 22px 70px}.track{position:static;gap:72px;transform:none!important}.wk.l{width:100%}.wk.s{width:78%}.wk h3{font-size:22px}.wk.s h3{font-size:19px}.wk.s .r{flex-direction:column;align-items:flex-start}
+#f3b,#f3c,#steps{display:none}
+.guests{padding-block:84px;gap:26px}.guests h2{font-size:56px;align-self:start}.guests ul{grid-template-columns:1fr 1fr;gap:38px 18px}.flow #f3a .left{min-height:0}.flow #f3a .right{padding:56px 22px 70px}
+#chef{display:block;height:auto}#chef>img{height:430px}#chef>div{padding:44px 22px 50px}#chef h2{font-size:50px}#chef blockquote{font-size:25px}#chef dt{font-size:20px}
+#end{height:780px}.big{width:620px;height:620px}.big h2{font-size:58px}.big .t{padding-bottom:10px}.big dl{font-size:15px}
+}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="rip" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".0025 .032" numOctaves="1" seed="5"/><feDisplacementMap in="SourceGraphic" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="plume"><path d="M112 372C96 330 34 306 44 236 52 182 14 150 36 88 56 30 112-4 168 14 222 32 214 84 236 128 266 188 244 232 212 270 190 298 176 336 170 372Z"/></clipPath></defs></svg>
+
+<section class="f" id="hero"><picture><source media="(max-width:767px)" srcset="../04-visual-bold/png/mobile-1-hero.jpg"><img src="../04-visual-bold/png/desktop-1-hero.jpg" alt="第 4 版首屏，維持不變" style="width:100%"></picture></section>
+<section class="f" id="say"><div class="shore"><div class="line">湯湯水水，<br>做水水的設計。</div></div>
+<div class="water"><div class="refl"><div class="line">湯湯水水，<br>做水水的設計。</div></div>
+<svg class="edge" viewBox="0 0 1440 34" preserveAspectRatio="none"><path d="M0 18C120 4 240 4 360 16S600 30 720 18 960 4 1080 14 1320 30 1440 16V0H0Z" fill="#d6c1b6"/><path d="M0 18C120 4 240 4 360 16S600 30 720 18 960 4 1080 14 1320 30 1440 16" fill="none" stroke="#fff" stroke-width="2.5"/></svg>
+<svg class="rings" viewBox="0 0 420 130" fill="none" stroke="#fff"><ellipse cx="210" cy="65" rx="40" ry="11" stroke-width="3"/><ellipse cx="210" cy="65" rx="110" ry="31" stroke-width="2" opacity=".6"/><ellipse cx="210" cy="65" rx="200" ry="58" stroke-width="1.5" opacity=".3"/></svg>
+<p class="say-t">水，在台語裡是漂亮。<br>我們為影展、品牌與公共議題做視覺設計。</p></div></section>
+
+<div id="shops"></div>
+<section class="f guests" id="guests"><h2>熟客</h2><ul>
+  <li><img src="../../images/customers/goldenhorse.png" alt="台北金馬影展執行委員會"></li><li><img src="../../images/customers/newpowerparty.png" alt="時代力量"></li><li><img src="../../images/customers/obank.png" alt="王道銀行"></li><li><img src="../../images/customers/goldenhorse2.png" alt="金馬創投會議"></li><li><img src="../../images/customers/customer.png" alt="新光影城"></li><li><img src="../../images/customers/customer1.png" alt="深夜名堂"></li><li><img src="../../images/customers/customer2.png" alt="台北市政府"></li><li><img src="../../images/customers/customer3.png" alt="MOCA 台北"></li><li><img src="../../images/customers/customer4.png" alt="HIVSTORY"></li><li><img src="../../images/customers/customer5.png" alt="Homey cafe"></li><li><img src="../../images/customers/customer6.png" alt="流浪動物花園"></li><li><img src="../../images/customers/customer7.png" alt="不流浪"></li>
+</ul></section>
+
+<section class="f" id="chef"><img src="../04-visual-bold/chef-halftone.webp" alt=""><div><h2>掌廚的人</h2><blockquote>「第一次可以在黑紙上印金印銀。」<small>寫在金馬 54 邀請卡的設計說明</small></blockquote><dl><dt>為什麼叫湯湯水水？</dt><dd>［待補：你的回答］</dd><dt>什麼樣的案子會讓你想接？</dt><dd>［待補：你的回答］</dd><dt>做設計時最龜毛的是什麼？</dt><dd>［待補：你的回答］</dd></dl></div></section>
+
+<section class="f" id="end"><div class="big"><svg viewBox="0 0 800 800"><path d="M62 560A372 372 0 0 0 742 552C690 640 610 690 560 700 500 716 470 690 410 712 330 740 250 700 200 690 140 676 90 620 62 560Z" fill="#b98a3a"/><path d="M110 600C190 690 300 730 410 726" stroke="#e7c88d" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/><circle cx="640" cy="205" r="13" fill="#b98a3a"/><circle cx="676" cy="238" r="7" fill="#b98a3a"/><circle cx="150" cy="330" r="9" fill="#b98a3a"/></svg>
+<div class="t"><h2>來喝碗湯</h2><dl><dt>Email</dt><dd>［待補］</dd><dt>電話</dt><dd>［待補］</dd><dt>時間</dt><dd>週一至週五 9:00–18:00</dd><dt>地址</dt><dd>大安區臥龍街 151 巷 27 號</dd></dl><span class="btn">洽談合作</span></div></div></section>
+<section class="f" id="steps"><div><div class="sb"><i style="inset:10px"></i></div>剛捲到：湯是滿的</div><div><div class="sb"><i style="inset:52px"></i><span style="color:#fff">來喝</span></div>繼續捲：湯越來越少</div><div><div class="sb"><span>來喝碗湯</span></div>見底：露出聯絡方式</div></section>
+<footer class="foot"><span>© 湯湯水水設計工作所</span><span>品牌形象、平面視覺、印刷物、插畫</span></footer>
+<script>
+const P='../../images/projects/',X=P+'index_projects/index_800_525_';
+const W={g:['金馬 54 邀請卡','2017｜主視覺',P+'goldenhorse54/invationcard4.jpg'],b:['金馬柏格曼影展','2018｜主視覺、展場',P+'ingmarbergman/ingmarbergman_800_525_4.jpg'],f:['飛魚愛南澳','2018｜主視覺、插畫',X+'1.jpg'],w:['再見瓦城','2018｜插畫',X+'9.jpg'],o:['王道彩虹聯名卡','2017｜品牌、公共議題',X+'8.jpg'],d:['帶我回家吧','主視覺、插畫、公共議題',X+'6.jpg']};
+const wk=(k,s)=>{const[t,m,i]=W[k];return`<div class="wk ${s}"><img src="${i}"><div class="r"><div><h3>${t}</h3><p>${m}</p></div><span class="btn">看作品</span></div></div>`};
+const it=(n,q,c,d,x,y)=>`<b style="width:${d}px;height:${d}px;left:${x}%;top:${y}%;background:${c}">${n}<small>${q}</small></b>`;
+const all=[['電影','3 件','#5a1026',178,52,8],['插畫','3 件','#0f4a2e',178,17,56],['平權','1 件','#d93f25',138,20,17],['紙','1 件','#6b4a1c',126,53,45],['動物','1 件','#23817f',126,54,70]];
+const steam='<svg class="steam" viewBox="0 0 420 420" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" filter="url(#soft)" opacity=".62"><path d="M120 400C70 320 190 280 130 190S180 80 150 20"/><path d="M230 400C290 310 180 270 240 180S210 90 250 30"/><path d="M330 400C290 330 380 290 330 210S370 130 340 80"/></svg>';
+const shop=(id,off,list,film)=>`<section class="f shop" id="${id}"><div class="left"><h2>湯頭配方</h2><p class="tip">挑一樣料，看那一類作品。</p><span class="allb ${film?'':'on'}">全部 6 件</span><div class="pot"><div class="broth ${film?'film':''}">${film?'<div class="ghost">電影</div>':''}${all.filter(a=>!film||a[0]!=='電影').map(a=>it(...a)).join('')}</div></div>${steam}</div><div class="right"><div class="track" style="top:56px;transform:translateY(${off}px)">${list.map(([k,s])=>wk(k,s)).join('')}</div></div></section>`;
+const six=[['g','l'],['b','s'],['f','l'],['w','s'],['o','l'],['d','s']];
+document.querySelector('#shops').innerHTML=shop('f3a',0,six)+shop('f3b',-1690,six)+shop('f3c',0,[['g','l'],['b','s'],['w','l']],1);
+</script></body></html>

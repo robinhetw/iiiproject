@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>概念視覺圖：精選作品與湯頭配方改善</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#d6c1b6;--ink:#2e2420;--drop:#73c8e3;--serif:"Noto Serif TC",serif;--pad:clamp(22px,5vw,80px)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:400 16px/1.8 "Noto Sans TC",sans-serif;background:#fff}h2,h3,p{margin:0}h2,h3{font-family:var(--serif);font-weight:900}img{display:block}
+.btn{display:inline-block;flex:none;background:var(--ink);color:#fff;font-weight:500;font-size:15px;line-height:1.6;padding:9px 24px;border-radius:99px;white-space:nowrap}
+/* A 精選作品 */
+#a{padding:110px var(--pad) 120px}#a>h2{font-size:clamp(44px,5.2vw,84px);line-height:1.15;margin-bottom:52px}
+.feat{display:grid;grid-template-columns:repeat(12,1fr);gap:76px 28px}.s7{grid-column:span 7}.s6{grid-column:span 6}.s5{grid-column:span 5}
+.im{height:clamp(300px,31vw,470px);overflow:hidden;background:#f5efeb}.im img{width:100%;height:100%;object-fit:cover}.im .tl{object-position:0 0}.im .mul{mix-blend-mode:multiply}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:18px}.cap h3{font-size:26px;line-height:1.4}.cap p{font-size:14px}
+.all{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:92px;background:var(--rose);border-radius:99px;padding:26px;font:900 clamp(22px,2.6vw,38px)/1.4 var(--serif)}.all svg{width:34px;height:20px}
+/* B 手機三個畫面 */
+#b{background:#efe9e4;padding:56px 60px 60px;display:grid;grid-template-columns:repeat(3,390px);gap:75px;width:1440px}
+.ph h3{font-size:25px;line-height:1.5}.ph>p{margin:2px 0 22px;font-size:15px;min-height:54px}.sc{position:relative;height:800px;overflow:hidden;background:#fff;border-radius:34px;box-shadow:0 24px 50px -24px #2e242080}
+.hd{position:absolute;inset:0 0 auto;height:62px;background:#fff;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-weight:500;font-size:15px}.hd img{width:132px}.hd span{display:flex;gap:18px}
+.l{background:var(--rose);height:580px;padding:80px 22px 0}.l h2{font-size:46px;line-height:1.2}.pot{position:absolute;left:18px;top:200px;width:354px;height:354px;border-radius:50%;background:#fffaf3;padding:11px;box-shadow:0 26px 50px -26px #2e242080}
+.br{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 34% 28%,#d9ae63,#b98a3a 62%,#9b7029)}
+.i{position:absolute;display:grid;place-content:center;text-align:center;color:#fff;border-radius:47% 53% 55% 45%/52% 45% 55% 48%;font:900 23px/1.15 var(--serif);box-shadow:0 8px 16px -6px #0008}.br>.i{font-size:32px}.br .i small{font-size:15px}.i small{display:block;font:500 12px/1.5 "Noto Sans TC"}
+.wk{padding:0 22px;margin-bottom:46px}.wk img{width:100%;aspect-ratio:3/2;object-fit:cover}.wk h3{font-size:22px;line-height:1.4}.wk p{font-size:14px}.wk .cap{margin-top:14px}
+.dock{position:absolute;left:-255px;bottom:-776px;width:900px;height:900px;border-radius:50%;background:#fffaf3;padding:9px;z-index:4;box-shadow:0 -12px 34px -8px #2e242070}.dock>div{width:100%;height:100%;border-radius:50%;background:var(--c)}
+.row{position:absolute;left:0;right:0;bottom:12px;z-index:6;height:84px}.row .i{width:68px;height:68px;font-size:20px}.row .i{line-height:1.15;box-shadow:0 0 0 2px #ffffff8c,0 8px 16px -6px #0008}.row .on{outline:3px solid #fff;outline-offset:2px}
+.now{position:absolute;left:22px;top:80px;font-weight:500;font-size:15px}
+/* D 桌機大選項 */
+.dk{position:relative;width:1440px;height:900px;overflow:hidden;background:#fff}.dk .hd{height:76px;padding:0 72px;font-size:16px}.dk .hd img{width:200px}.dk .hd span{gap:36px}.dk .lf{position:absolute;inset:0 auto 0 0;width:605px;background:var(--rose)}.dk h2{position:absolute;left:72px;top:100px;font-size:72px;line-height:1.2}.dk .tp{position:absolute;left:72px;top:192px;display:flex;gap:18px;align-items:center}.dk .tp b{font-weight:500;font-size:16px;border:2px solid var(--ink);border-radius:99px;padding:5px 22px}.dk .tp .on{background:var(--ink);color:#fff}
+.dk .pot{left:16px;top:262px;width:612px;height:612px;padding:19px}.dk .br>.i{font-size:54px}.dk .br .i small{font-size:20px}.dk .rt{position:absolute;left:692px;right:72px;top:116px}.dk .wk{padding:0;margin-bottom:80px}
+@media(max-width:767px){.dk{display:none}}
+/* C 碗底圖樣 */
+#c{width:1440px;padding:56px 60px 64px;background:var(--rose)}#c h3{font-size:27px;margin-top:44px}#c h3:first-child{margin-top:0}#c>p{margin-bottom:20px;font-size:15px}.rw{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}.rw figure{margin:0;text-align:center;font-weight:500;font-size:15px}
+.bw{position:relative;aspect-ratio:1;border-radius:50%;background:#fffaf3;padding:9px;box-shadow:0 20px 36px -20px #2e2420a0;margin-bottom:10px}.bw>div{position:relative;height:100%;border-radius:50%;overflow:hidden;background:var(--c)}.bw .p{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bw .p.lg{inset:15%;width:70%;height:70%;object-fit:contain;filter:brightness(0) invert(1);opacity:.2}.bw .sh{position:absolute;inset:0;background:radial-gradient(circle at 34% 28%,#ffffff3d,transparent 48%,#0000003d)}.bw .i{font-size:15px;box-shadow:0 6px 12px -5px #000a}
+@media(max-width:767px){#c{display:none}#a{padding-block:72px 80px}#a>h2{font-size:48px;margin-bottom:30px}.feat{display:block}.card{margin-bottom:52px}.im{height:auto;aspect-ratio:3/2}.cap h3{font-size:21px}.all{margin-top:8px;padding:20px;font-size:22px}#b{display:none}}
+</style></head><body>
+<section id="a"></section><section id="b"></section><section id="c"></section><section class="dk" id="d1"></section><section class="dk" id="d2"></section>
+<script>
+const P='../../images/projects/',X=P+'index_projects/index_800_525_';
+const W={g:['金馬 54 邀請卡','2017｜主視覺',P+'goldenhorse54/invationcard4.jpg'],b:['金馬柏格曼影展','2018｜主視覺、展場',P+'ingmarbergman/ingmarbergman_800_525_4.jpg','tl'],o:['王道彩虹聯名卡','2017｜品牌、公共議題',X+'8.jpg'],f:['飛魚愛南澳','2018｜主視覺、插畫',X+'1.jpg'],d:['帶我回家吧','年份待補｜主視覺、插畫、公共議題',X+'6.jpg','mul'],w:['再見瓦城','2018｜插畫',X+'9.jpg']};
+const cap=k=>`<div class="cap"><div><h3>${W[k][0]}</h3><p>${W[k][1]}</p></div><span class="btn">看作品</span></div>`;
+a.innerHTML='<h2>精選作品</h2><div class="feat">'+[['g',7],['b',5],['o',5],['f',7],['d',6],['w',6]].map(([k,s])=>`<div class="card s${s}"><div class="im"><img class="${W[k][3]||''}" src="${W[k][2]}"></div>${cap(k)}</div>`).join('')+'</div><div class="all">看全部作品<svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3"><path d="M0 10H31M22 1.5 31 10 22 18.5"/></svg></div>';
+const C={電影:'#5a1026',插畫:'#0f4a2e',紙:'#6b4a1c',公共議題:'#d93f25'};
+const hd='<div class="hd"><img src="../../images/logooffical.svg"><span><b style="font-weight:500">作品</b><b style="font-weight:500">關於</b><b style="font-weight:500">聯絡</b></span></div>';
+const it=(n,q,s,x,y)=>`<div class="i" style="width:${s}px;height:${s}px;left:${x}px;top:${y}px;background:${C[n]}">${n==='公共議題'?'公共<br>議題':n}<small>${q} 件</small></div>`;
+const wk=k=>`<div class="wk"><img src="${W[k][2]}">${cap(k)}</div>`;
+const dock=(on,c)=>`<div class="dock" style="--c:${c}"><div></div></div><div class="row">${['全部',...Object.keys(C)].map((n,i)=>`<div class="i ${n===on?'on':''}" style="left:${7+i*77}px;top:${[14,4,0,4,14][i]}px;background:${C[n]||'#2e2420'}">${n==='公共議題'?'公共<br>議題':n}</div>`).join('')}</div>`;
+b.innerHTML=`<div class="ph"><h3>1　剛進來：看到整碗湯</h3><p>和現在一樣，挑一樣料放進湯裡。</p><div class="sc">${hd}<div class="l"><h2>全部作品</h2><p>挑一樣料，看那一類作品。</p><div class="pot"><div class="br">${it('電影',3,134,172,34)+it('插畫',3,134,28,164)+it('公共議題',2,130,34,30)+it('紙',1,124,172,174)}</div></div></div><div style="padding-top:34px">${wk('g')}</div></div></div>
+<div class="ph"><h3>2　往下看：碗沉到底部</h3><p>湯碗縮成一道弧，四樣料排在大拇指按得到的地方。</p><div class="sc">${hd}<div style="padding-top:92px">${wk('g')+wk('b')+wk('f')}</div>${dock('全部','#b98a3a')}</div></div>
+<div class="ph"><h3>3　直接換料：不用往上滑</h3><p>點「插畫」，湯變綠色，作品換成插畫類，並回到第一件。</p><div class="sc">${hd}<p class="now">插畫，3 件作品</p><div style="padding-top:122px">${wk('f')+wk('w')+wk('d')}</div>${dock('插畫','#0f4a2e')}</div></div>`;
+
+const K={全部:'#b98a3a',電影:C.電影,插畫:C.插畫,紙:C.紙,公共議題:C.公共議題},ph={全部:W.g[2],電影:W.b[2],插畫:W.f[2],紙:P+'goldenhorse54/invationcard5.jpg',公共議題:X+'8.jpg'};
+const pos=[[60,16],[17,24],[62,60],[22,62]];
+const bw=(k,inner)=>'<figure><div class="bw"><div style="--c:'+K[k]+'">'+inner+'<div class="sh"></div>'+Object.keys(C).filter(n=>n!==k).map((n,i)=>'<div class="i" style="width:54px;height:54px;left:'+pos[i][0]+'%;top:'+pos[i][1]+'%;background:'+C[n]+'">'+(n==='公共議題'?'公共<br>議題':n)+'</div>').join('')+'</div></div>'+k+'</figure>';
+const sv=x=>'<svg class="p" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-linecap="round">'+x+'</svg>',R=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const pat={
+全部:sv('<g opacity=".42" stroke-width="2.4">'+R(9,j=>R(6,i=>{const x=i*40+(j%2)*20-10,y=j*24+14;return [18,12,6].map(r=>'<path d="M'+(x-r)+' '+y+'a'+r+' '+r+' 0 0 1 '+2*r+' 0"/>').join('')}))+'</g>'),
+電影:sv('<g opacity=".4"><circle cx="100" cy="100" r="86" stroke-width="2"/><circle cx="100" cy="100" r="66" stroke-width="2"/>'+R(28,i=>'<rect x="96" y="19" width="8" height="10" rx="2" fill="#fff" stroke="none" transform="rotate('+i*360/28+' 100 100)"/>')+R(5,i=>'<circle cx="100" cy="66" r="15" stroke-width="2.6" transform="rotate('+i*72+' 100 100)"/>')+'<circle cx="100" cy="100" r="9" fill="#fff" stroke="none"/></g>'),
+插畫:sv('<g opacity=".45">'+R(8,i=>'<g transform="rotate('+i*45+' 100 100)"><path d="M100 78C78 60 80 28 100 16C120 28 122 60 100 78Z" fill="#fff" stroke="none"/><path d="M100 70V34" stroke="'+K.插畫+'" stroke-width="3"/><path d="M100 78C78 60 80 28 100 16C120 28 122 60 100 78Z" transform="rotate(22.5 100 100) translate(50 9) scale(.5)" stroke-width="5"/></g>')+'<circle cx="100" cy="100" r="13" stroke-width="5"/></g>'),
+紙:sv('<g opacity=".5" stroke-width="2.2" stroke-linejoin="round">'+R(4,i=>'<g transform="rotate('+i*90+' 100 100)"><path d="M100 100L100 30L135 65Z" fill="#fff" fill-opacity=".55"/><path d="M100 30L170 30L135 65Z" fill="#fff" fill-opacity=".18"/><path d="M100 100L170 30"  stroke-dasharray="5 5"/></g>')+'<circle cx="100" cy="100" r="6" fill="#fff" stroke="none"/><circle cx="100" cy="100" r="92" stroke-dasharray="7 7"/></g>'),
+公共議題:sv('<g stroke-width="9" opacity=".8">'+['#f6b73c','#f4e27a','#57b56c','#4aa6d8','#8a63b8'].map((c,i)=>'<circle cx="100" cy="100" r="'+(86-i*11)+'" stroke="'+c+'" stroke-dasharray="'+(26-i*2)+' 14" transform="rotate('+i*17+' 100 100)"/>').join('')+'</g>')};
+const rw=f=>'<div class="rw">'+Object.keys(K).map(k=>bw(k,f(k))).join('')+'</div>';
+c.innerHTML='<h3>甲　手繪碗花</h3><p>像老碗公的花紋，每種料有自己的圖案：水波、電影片盤、花瓣、摺紙風車、彩虹。</p>'+rw(k=>pat[k])+'<h3>乙　作品沉在湯底</h3><p>碗底直接是那一類的代表作，透過湯色隱約看見。</p>'+rw(k=>'<img class="p" style="opacity:.5" src="'+ph[k]+'">')+'<h3>丙　品牌標誌</h3><p>每一碗都是同一個 logo，只換湯色。</p>'+rw(k=>'<img class="p lg" src="../../images/blogo.png">');
+
+const bowl=(k,items)=>'<div class="pot"><div class="br" style="background:'+K[k]+'">'+pat[k]+'<div class="shd"></div>'+items+'</div></div>';
+const dk=(k,items,ws)=>hd+'<div class="lf"><h2>全部作品</h2><p class="tp">挑一樣料，看那一類作品。<b class="'+(k==='全部'?'on':'')+'">全部 6 件</b></p>'+bowl(k,items)+'</div><div class="rt">'+ws.map(wk).join('')+'</div>';
+d1.innerHTML=dk('全部',it('電影',3,234,292,58)+it('插畫',3,234,46,282)+it('公共議題',2,226,52,48)+it('紙',1,218,298,302),['g','b']);
+d2.innerHTML=dk('插畫',it('電影',3,234,300,72)+it('公共議題',2,226,44,96)+it('紙',1,218,182,326),['f','w']);
+document.querySelector('#b .br').insertAdjacentHTML('afterbegin',pat.全部);
+document.querySelectorAll('.dk .cap h3').forEach(e=>e.style.fontSize='28px');
+</script></body></html>

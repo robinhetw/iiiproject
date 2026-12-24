@@ -1,0 +1,267 @@
+{
+ "mask": {
+  "h": "e6b9c95a3b",
+  "files": [
+   [
+    478,
+    678,
+    "mask-478.webp"
+   ]
+  ]
+ },
+ "chef-halftone": {
+  "h": "dd9c70c782",
+  "files": [
+   [
+    800,
+    1000,
+    "chef-halftone-800.webp"
+   ],
+   [
+    1200,
+    1500,
+    "chef-halftone-1200.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/key-visual": {
+  "h": "cc45790f68",
+  "files": [
+   [
+    800,
+    338,
+    "works-goldenhorse54-key-visual-800.webp"
+   ],
+   [
+    1600,
+    677,
+    "works-goldenhorse54-key-visual-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-4": {
+  "h": "300b1ebc54",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-4-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-4-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-2": {
+  "h": "2d72317cb8",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-2-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-2-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-3": {
+  "h": "db3996ad1e",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-3-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-3-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-1": {
+  "h": "5437024214",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-1-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-1-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-5": {
+  "h": "0449e2f359",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-5-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-5-1600.webp"
+   ]
+  ]
+ },
+ "works/goldenhorse54/card-6": {
+  "h": "6c300551e8",
+  "files": [
+   [
+    800,
+    533,
+    "works-goldenhorse54-card-6-800.webp"
+   ],
+   [
+    1600,
+    1066,
+    "works-goldenhorse54-card-6-1600.webp"
+   ]
+  ]
+ },
+ "works/bergman/key-visual-wide": {
+  "h": "846d980eef",
+  "files": [
+   [
+    800,
+    382,
+    "works-bergman-key-visual-wide-800.webp"
+   ],
+   [
+    849,
+    405,
+    "works-bergman-key-visual-wide-849.webp"
+   ]
+  ]
+ },
+ "works/bergman/key-visual": {
+  "h": "f0c1a7e16c",
+  "files": [
+   [
+    800,
+    525,
+    "works-bergman-key-visual-800.webp"
+   ]
+  ]
+ },
+ "works/bergman/talk-1": {
+  "h": "db82d0decb",
+  "files": [
+   [
+    800,
+    525,
+    "works-bergman-talk-1-800.webp"
+   ]
+  ]
+ },
+ "works/bergman/talk-2": {
+  "h": "ba38c79c6e",
+  "files": [
+   [
+    800,
+    525,
+    "works-bergman-talk-2-800.webp"
+   ]
+  ]
+ },
+ "works/bergman/talk-3": {
+  "h": "f148d976e1",
+  "files": [
+   [
+    800,
+    525,
+    "works-bergman-talk-3-800.webp"
+   ]
+  ]
+ },
+ "works/obank/card": {
+  "h": "b47b41fe8b",
+  "files": [
+   [
+    800,
+    525,
+    "works-obank-card-800.webp"
+   ]
+  ]
+ },
+ "works/nanao/key-visual": {
+  "h": "2f0781de88",
+  "files": [
+   [
+    800,
+    525,
+    "works-nanao-key-visual-800.webp"
+   ]
+  ]
+ },
+ "works/nanao/detail": {
+  "h": "d38f9dd243",
+  "files": [
+   [
+    800,
+    525,
+    "works-nanao-detail-800.webp"
+   ]
+  ]
+ },
+ "works/homeys/key-visual": {
+  "h": "0d53a28708",
+  "files": [
+   [
+    800,
+    474,
+    "works-homeys-key-visual-800.webp"
+   ],
+   [
+    849,
+    503,
+    "works-homeys-key-visual-849.webp"
+   ]
+  ]
+ },
+ "works/homeys/illustration": {
+  "h": "62fd5db0a0",
+  "files": [
+   [
+    800,
+    525,
+    "works-homeys-illustration-800.webp"
+   ]
+  ]
+ },
+ "works/mandalay/poster": {
+  "h": "bc26938740",
+  "files": [
+   [
+    800,
+    568,
+    "works-mandalay-poster-800.webp"
+   ],
+   [
+    926,
+    657,
+    "works-mandalay-poster-926.webp"
+   ]
+  ]
+ },
+ "works/mandalay/detail": {
+  "h": "bfaa1a9443",
+  "files": [
+   [
+    800,
+    525,
+    "works-mandalay-detail-800.webp"
+   ]
+  ]
+ }
+}

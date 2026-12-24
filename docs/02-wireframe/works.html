@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wireframe｜作品列表</title><link rel="stylesheet" href="wireframe.css"></head>
+<body>
+<header><a class="logo" href="index.html">LOGO</a><nav><a href="works.html" aria-current="page">作品</a><a href="about.html">關於</a><a href="#contact">聯絡</a></nav></header>
+<main>
+<section data-k="列表 A 篩選＋作品牆"><h1>作品</h1><div class="tags"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">主視覺</button><button type="button" aria-pressed="false">品牌</button><button type="button" aria-pressed="false">插畫</button><button type="button" aria-pressed="false">展場</button><button type="button" aria-pressed="false">公共議題</button></div><div class="grid"><a class="card " href="work-detail.html" data-tags="主視覺"><div class="ph "><span>作品圖：金馬 54 典禮暨影展系列邀請卡</span></div><h3>金馬 54 典禮暨影展系列邀請卡</h3><p class="sub">2017｜主視覺</p></a><a class="card " href="work-detail.html" data-tags="主視覺 展場"><div class="ph "><span>作品圖：2018 金馬柏格曼影展</span></div><h3>2018 金馬柏格曼影展</h3><p class="sub">2018｜主視覺、展場</p></a><a class="card " href="work-detail.html" data-tags="主視覺 插畫"><div class="ph "><span>作品圖：飛魚愛南澳 飛在 Aynomi</span></div><h3>飛魚愛南澳 飛在 Aynomi</h3><p class="sub">2018｜主視覺、插畫</p></a><a class="card " href="work-detail.html" data-tags="主視覺"><div class="ph "><span>作品圖：2019 世界體育之都</span></div><h3>2019 世界體育之都</h3><p class="sub">2018｜主視覺</p></a><a class="card " href="work-detail.html" data-tags="品牌 公共議題"><div class="ph "><span>作品圖：泳敢改變 唐聖捷</span></div><h3>泳敢改變 唐聖捷</h3><p class="sub">2018｜品牌、公共議題</p></a><a class="card " href="work-detail.html" data-tags="主視覺 插畫 公共議題"><div class="ph "><span>作品圖：帶我回家吧 不流浪音樂會</span></div><h3>帶我回家吧 不流浪音樂會</h3><p class="sub">年份待補｜主視覺、插畫、公共議題</p></a><a class="card " href="work-detail.html" data-tags="主視覺"><div class="ph "><span>作品圖：金馬 53 影展暨典禮視覺延伸</span></div><h3>金馬 53 影展暨典禮視覺延伸</h3><p class="sub">2016｜主視覺</p></a><a class="card " href="work-detail.html" data-tags="品牌 公共議題"><div class="ph "><span>作品圖：王道銀行 彩虹聯名卡</span></div><h3>王道銀行 彩虹聯名卡</h3><p class="sub">2017｜品牌、公共議題</p></a><a class="card " href="work-detail.html" data-tags="插畫"><div class="ph "><span>作品圖：再見瓦城 海報 Redesign</span></div><h3>再見瓦城 海報 Redesign</h3><p class="sub">2018｜插畫</p></a></div></section>
+<script>
+const b=[...document.querySelectorAll('.tags button')];
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('.grid .card').forEach(c=>c.hidden=x.textContent!=='全部'&&!c.dataset.tags.split(' ').includes(x.textContent))});
+</script></main>
+<section class="contact" id="contact" data-k="共用 聯絡區"><div class="in">
+<div><h2>有設計需求，歡迎聊聊</h2><a class="btn" href="#contact">洽談合作</a></div>
+<dl><dt>Email</dt><dd>［待補］</dd><dt>電話</dt><dd>［待補］</dd><dt>時間</dt><dd>週一至週五 9:00–18:00</dd><dt>地址</dt><dd>大安區臥龍街 151 巷 27 號（連到地圖）</dd><dt>社群</dt><dd>［待補］</dd></dl>
+</div></section>
+<footer><span>© 湯湯水水設計工作所</span><span>品牌形象、平面視覺、印刷物、插畫</span></footer>
+</body></html>

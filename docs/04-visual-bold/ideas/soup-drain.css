@@ -1,0 +1,9 @@
+/* 點子保存：湯隨捲動喝到見底。使用時接在 bold.css 後面 */
+.end{position:relative;background:var(--ink)}.end.drain{height:260vh}#contact{position:absolute;left:0;bottom:0;width:1px;height:100vh;height:100svh}
+.table{position:sticky;top:0;height:100vh;height:100svh;min-height:640px;padding-top:76px;overflow:hidden;display:grid;place-items:center}
+.big{position:relative;height:min(100svh - 116px,86vw);min-height:540px;aspect-ratio:1;border-radius:50%;background:#fffaf3;box-shadow:0 40px 90px #000a}.big::before{content:"";position:absolute;inset:2.8%;border-radius:50%;background:radial-gradient(circle at 50% 42%,#fffdf8 38%,#efe4d3 72%,#d9c8b0)}
+.left-over{position:absolute;inset:2.8%;width:94.4%;height:94.4%}.fill{display:none;position:absolute;inset:2.8%;border-radius:50%;background:radial-gradient(circle at 34% 28%,#d9ae63,#b98a3a 62%,#9b7029);will-change:clip-path;pointer-events:none}.drain .fill{display:block}.fill b{position:absolute;left:0;right:0;text-align:center;color:#fff;font-family:var(--serif);font-weight:900;line-height:1.2;white-space:nowrap}
+.base{position:absolute;inset:0 0 8%;display:flex;flex-direction:column;align-items:center;justify-content:center}.base h2{font-size:clamp(50px,min(7.4vw,11.5svh),112px);line-height:1.2}.base dl{display:grid;grid-template-columns:auto auto;gap:2px 20px;margin:min(2.4svh,22px) 0 min(2.8svh,26px)}.base dt{color:#7f6048}.base .btn{background:#c8261f;font-size:18px;padding:12px 36px}.base .btn:hover{background:var(--ink)}
+@media(max-width:767px){
+ .table{padding-top:62px}.big{height:auto;width:156vw;min-height:0;margin:0 -28vw}.base dl{font-size:15px}.end.drain{height:230vh}
+}
