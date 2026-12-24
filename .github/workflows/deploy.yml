@@ -1,4 +1,4 @@
-# 推到 master 就自動產生網站並發布到 GitHub Pages
+# 推到 master 就自動產生網站並發布到 GitHub Pages（Pages 的 Source 要設為 GitHub Actions）
 name: 發布網站
 on:
   push:
