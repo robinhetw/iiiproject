@@ -1,5 +1,7 @@
 # 湯湯水水設計工作所
 
+[English](#english)
+
 > 湯湯水水，做水水的設計。
 
 網站：https://robinhetw.github.io/iiiproject/
@@ -58,3 +60,47 @@ node site/serve.mjs
 
 ## 版權
 作品、圖片與文字的權利屬於湯湯水水設計工作所及各作品的權利人，未經同意請勿使用。
+
+---
+
+## English
+
+This is the portfolio site of Town Tongue Design (湯湯水水設計工作所), a studio that designs for film festivals, brands and social causes. I built the site, and the studio provided the content.
+
+**See it: <https://robinhetw.github.io/iiiproject/>** (in Chinese)
+
+The studio's name plays on soup and water. In Taiwanese, the word for "water" also means "pretty", so the whole site is set in a bowl of soup.
+
+### Things to try
+
+- **Stir the soup**: the water on the homepage follows your mouse or finger. Let a drop fall and it shows another work.
+- **Scroll down**: the tagline floats up one character at a time, with the works showing through the reflection.
+- **Pick an ingredient**: the page with all the works sorts them as ingredients in a bowl. Choose one to see that kind of work.
+- **Open a work**: each has its own color, and its main image ripples.
+
+If your system is set to reduce motion, you get a still version.
+
+### Run it locally
+
+You need [Node.js](https://nodejs.org/) 20.11 or later, and Chrome or Edge. There are no packages to install.
+
+```sh
+node site/build.mjs
+node site/serve.mjs
+```
+
+Then open http://localhost:4321. On Windows you can double-click `site/preview.cmd` instead.
+
+### Where things are
+
+| Path | What it is |
+|---|---|
+| `site/content/works/` | One folder per work, with its text and images |
+| `site/content/site.json` | Contact details, tagline and client list |
+| `site/templates.mjs`, `site/src/` | Page templates, styles and effects |
+| `docs/` | Sitemap, wireframes, visual drafts and prototypes from the redesign |
+| `index.html`, `graphic*.html`, `css/`, `JS/`, `images/` in the root | The old site, kept as a record |
+
+### Copyright
+
+The works, images and text belong to Town Tongue Design and the respective rights holders. Please don't use them without permission.
